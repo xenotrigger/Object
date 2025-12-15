@@ -7,11 +7,12 @@ namespace Object
     {
         static void Main()
         {
-        Vacation.Where();
+        Vacation trip = new Vacation();
+        trip.Where();
         }
         class Vacation
         {
-            public static void Where()
+            public void Where()
             {
                 WriteLine("Where will you go on your next vaction?");
                 string? Destination = ReadLine();
